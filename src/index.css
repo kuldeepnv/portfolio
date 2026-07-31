@@ -292,8 +292,8 @@ color: var(--primary);
 
 .filter-btn:hover,
 .filter-btn.active {
-  background: var(--primary);
-  color: var(--accent);
+  background: var(--accent);
+  color: var(--primary);
 }
 
 .filter-btn:last-child {
