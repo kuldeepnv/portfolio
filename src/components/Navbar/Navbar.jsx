@@ -33,19 +33,6 @@ function Navbar({ theme, toggleTheme }) {
                     </li>
                 </ul>
 
-                <div style={{ display: 'flex', gap: '15px', alignItems: 'center' }}>
-                    <button className="theme-toggle" onClick={toggleTheme}>
-                        {theme === "dark" ? "☀️" : "🌙"}
-                    </button>
-
-                    <button 
-                        className="menu-toggle" 
-                        onClick={() => setIsMenuOpen(!isMenuOpen)}
-                        aria-label="Toggle navigation"
-                    >
-                        ☰
-                    </button>
-                </div>
             </nav>
         </header>
     );
