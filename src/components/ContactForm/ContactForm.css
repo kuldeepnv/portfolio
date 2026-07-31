@@ -1,6 +1,6 @@
 /* === CONTACT FORM === */
 .contact-section{
-    background: var(--light);
+    background: var(--primary);
 }
 
 .form-group{
@@ -11,7 +11,7 @@
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: var(--primary);
+    color: var(--accent);
 }
 
 .form-group input,
@@ -19,7 +19,7 @@
 .form-select{
     width: 100%;
     padding: 14px 16px;
-    border: 2px solid #DDD;
+    border: 2px solid var(--accent);
     border-radius: 8px;
     font-size: 1rem;
     transition: border-color 0.3s, box-shadow 0.3s;

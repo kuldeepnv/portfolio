@@ -1,9 +1,10 @@
 /* src/components/SkillCard/SkillCard.css */
 
 .skill-card {
-background: var(--light);
+background: var(--primary);
 border: 2px solid var(--primary);
 border-radius: 12px;
+border-color: var(--accent);
 padding: 30px 20px;
 text-align: center;
 transition: transform 0.3s, box-shadow 0.3s;
