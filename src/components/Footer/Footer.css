@@ -1,0 +1,7 @@
+/* === FOOTER === */
+.site-footer{
+    background: var(--primary);
+    color: var(--accent);
+    text-align: center;
+    padding: 40px 5%;
+}
