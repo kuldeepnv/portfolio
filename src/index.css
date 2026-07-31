@@ -274,7 +274,7 @@ border-color: var(--accent);
 }
 
 .btn-secondary:hover {
-background: var(--white);
+background: var(--accent);
 color: var(--primary);
 }
 
